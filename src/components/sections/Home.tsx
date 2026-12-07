@@ -3,6 +3,7 @@ import Type from "../Type";
 import { AiFillGithub } from "react-icons/ai";
 import { MdEmail } from "react-icons/md";
 import { BsMouse } from "react-icons/bs";
+import { Link } from "react-router-dom";
 
 export const Home: React.FC = () => {
   return (
@@ -59,48 +60,43 @@ export const Home: React.FC = () => {
           </h2>
 
           <p className="text-custom-gray text-lg leading-relaxed md:text-xl md:leading-relaxed">
-            I'm a software engineer specializing in building exceptional digital
-            experiences. Currently, I'm focused on building accessible,
-            human-centered products at{" "}
-            <span className="text-custom-cream font-semibold">Menteerio</span>.
+            I'm an{" "}
+            <span className="text-custom-cream font-semibold">AI &amp; Automation Engineer</span>{" "}
+            who builds AI agents, LLM-powered
+            tools and automations that take routine work off people's plates —
+            from Slack bots to call-to-task pipelines.
           </p>
 
           <p className="text-custom-gray text-lg leading-relaxed md:text-xl md:leading-relaxed">
-            I'm a beginner in{" "}
-            <span className="text-custom-accent font-semibold">JavaScript</span>
-            ,{" "}
-            <span className="text-custom-accent font-semibold">TypeScript</span>
-            , <span className="text-custom-accent font-semibold">React</span>,
-            and{" "}
-            <span className="text-custom-accent font-semibold">
-              React Native
-            </span>{" "}
-            — and I enjoy learning to work across both backend and frontend
-            stacks.
+            I work with AI coding agents like{" "}
+            <span className="text-custom-accent font-semibold">Claude Code</span> and{" "}
+            <span className="text-custom-accent font-semibold">Codex</span>, build workflows on{" "}
+            <span className="text-custom-accent font-semibold">n8n</span> and{" "}
+            <span className="text-custom-accent font-semibold">Temporal</span>, and connect LLMs to real tools through{" "}
+            <span className="text-custom-accent font-semibold">MCP</span>. I write code mostly in TypeScript and Python, and I
+            keep a person in the loop wherever a mistake would be costly.
           </p>
 
           <p className="text-custom-gray text-lg leading-relaxed md:text-xl md:leading-relaxed">
-            My key areas of interest include developing{" "}
-            <span className="text-custom-accent font-semibold">
-              Web Applications
-            </span>
-            ,{" "}
-            <span className="text-custom-accent font-semibold">
-              Mobile Apps
-            </span>
-            , and exploring new modern technologies and frameworks.
+            My key areas of interest include{" "}
+            <span className="text-custom-accent font-semibold">AI technologies</span> — LLMs, agents and the frameworks around
+            them —{" "}
+            <span className="text-custom-accent font-semibold">Workflow Automation</span> and{" "}
+            <span className="text-custom-accent font-semibold">Software Engineering</span> in general, from web and mobile apps to
+            backend systems. I also study Software Engineering at Igor Sikorsky
+            Kyiv Polytechnic Institute.
           </p>
 
           {/* Buttons */}
           <div className="mt-12 flex flex-col justify-center gap-6 sm:flex-row">
-            <a
-              href="#projects"
+            <Link
+              to="/projects"
               className="group relative overflow-hidden border-2 border-custom-accent text-custom-accent hover:text-custom-bg flex items-center justify-center gap-3 rounded-xl px-8 py-4 font-bold text-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-custom-accent/30"
             >
               <span className="absolute inset-0 bg-custom-accent translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
               <AiFillGithub className="relative z-10 text-2xl" />
               <span className="relative z-10">Check my work</span>
-            </a>
+            </Link>
 
             <a
               href="https://t.me/tup_og"

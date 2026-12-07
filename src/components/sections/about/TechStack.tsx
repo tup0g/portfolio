@@ -1,16 +1,48 @@
-import { SiReact, SiTypescript, SiJavascript, SiTailwindcss, SiVite, SiGit, SiPostgresql, SiDocker, SiHtml5 } from "react-icons/si";
+import {
+  SiClaude, SiOpenai, SiTemporal, SiSlack, SiClickup, SiGoogleappsscript, SiZapier,
+  SiTypescript, SiJavascript, SiReact, SiNextdotjs, SiNodedotjs, SiTailwindcss, SiVite, SiPrisma,
+  SiPostgresql, SiGooglebigquery, SiLooker, SiGrafana,
+  SiPython, SiGit, SiGithubactions, SiVitest, SiDocker,
+} from "react-icons/si";
+import { TbPlugConnected, TbBrandReactNative, TbBrandCSharp, TbMasksTheater } from "react-icons/tb";
+import { N8nIcon } from "./N8nIcon";
 
 function Techstack() {
   const icons = [
-    { icon: <SiReact />, name: "React" },
+    // AI engineering
+    { icon: <SiClaude />, name: "Claude Code" },
+    { icon: <TbPlugConnected />, name: "MCP" },
+    { icon: <SiOpenai />, name: "LLM APIs" },
+    // Automation
+    { icon: <N8nIcon />, name: "n8n" },
+    { icon: <SiTemporal />, name: "Temporal" },
+    { icon: <SiSlack />, name: "Slack API" },
+    { icon: <SiClickup />, name: "ClickUp API" },
+    { icon: <SiGoogleappsscript />, name: "Apps Script" },
+    { icon: <SiZapier />, name: "Zapier" },
+    // Web
     { icon: <SiTypescript />, name: "TypeScript" },
     { icon: <SiJavascript />, name: "JavaScript" },
+    { icon: <SiReact />, name: "React" },
+    { icon: <TbBrandReactNative />, name: "React Native" },
+    { icon: <SiNextdotjs />, name: "Next.js" },
+    { icon: <SiNodedotjs />, name: "Node.js" },
     { icon: <SiTailwindcss />, name: "Tailwind" },
     { icon: <SiVite />, name: "Vite" },
-    { icon: <SiGit />, name: "Git" },
+    { icon: <SiPrisma />, name: "Prisma" },
+    // Data
     { icon: <SiPostgresql />, name: "PostgreSQL" },
+    { icon: <SiGooglebigquery />, name: "BigQuery" },
+    { icon: <SiLooker />, name: "Looker Studio" },
+    { icon: <SiGrafana />, name: "Grafana" },
+    // Other
+    { icon: <SiPython />, name: "Python" },
+    { icon: <TbBrandCSharp />, name: "C#" },
+    { icon: <SiGit />, name: "Git" },
+    { icon: <SiGithubactions />, name: "GitHub Actions" },
+    { icon: <TbMasksTheater />, name: "Playwright" },
+    { icon: <SiVitest />, name: "Vitest" },
     { icon: <SiDocker />, name: "Docker" },
-    { icon: <SiHtml5 />, name: "HTML5" },
   ];
 
   return (

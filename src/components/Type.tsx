@@ -6,10 +6,10 @@ const Type = () => {
       <Typewriter
         options={{
           strings: [
-            'FrontEnd Developer',
+            'AI Engineer',
+            'Automation Engineer',
+            'AI Agent Builder',
             'Tea Lover',
-            'React Native Beginner',
-            'VibeCoding',
             'Student',
           ],
           autoStart: true,

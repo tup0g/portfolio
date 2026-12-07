@@ -1,14 +1,21 @@
-import { SiMacos } from "react-icons/si";
+import { SiMacos, SiClaude, SiOpenai, SiGithub, SiClickup, SiSlack } from "react-icons/si";
 import { VscTerminal } from "react-icons/vsc";
+import { N8nIcon } from "./N8nIcon";
 
 function Toolstack() {
   const tools = [
     { icon: <SiMacos />, name: "macOS" },
     { icon: <VscTerminal />, name: "Terminal" },
+    { icon: <SiClaude />, name: "Claude Code" },
+    { icon: <SiOpenai />, name: "Codex" },
+    { icon: <SiGithub />, name: "GitHub" },
+    { icon: <SiClickup />, name: "ClickUp" },
+    { icon: <SiSlack />, name: "Slack" },
+    { icon: <N8nIcon />, name: "n8n" },
   ];
 
   return (
-    <div className="grid grid-cols-2 gap-4 pb-12 md:grid-cols-3 lg:grid-cols-6">
+    <div className="grid grid-cols-2 gap-4 pb-12 md:grid-cols-4 lg:grid-cols-8">
       {tools.map((item, index) => (
         <div
           key={index}
